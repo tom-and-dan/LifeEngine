@@ -105,9 +105,14 @@ The backend expects configuration values such as:
 
 A sample configuration is provided in [web-server/example-env.txt](web-server/example-env.txt).
 
+
 ## Documentation
 
-Additional documentation and internal notes can be found in the project folders under [1.Docs](1.Docs).
+- [Technical Report](1.Docs/LifeEngine%20Technical%20Report.pdf) — System architecture, implementation decisions, technologies and project evaluation.
+- [Test Plan](1.Docs/LifeEngine%20Test%20Plan.pdf) — Testing strategy, 20 system requirements, 30 test cases and requirements traceability.
+
+These documents were produced as part of our University of Kent final-year project.
+
 
 ## Authors
 
