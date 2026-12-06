@@ -134,4 +134,4 @@ These documents were produced as part of our University of Kent final-year proje
 
 ## Project Status
 
-Active development project (University of Kent Computer Science undergraduate project).
+University of Kent final-year Computer Science project, completed in 2026. The repository represents the academic project implementation and may receive further improvements.
