@@ -1,6 +1,15 @@
 # LifeEngine (University Project)
 
-LifeEngine is a full-stack scheduling application designed to help users organise their time more intelligently. The platform combines a React frontend with a Flask backend and uses an AI-assisted planning interface and genetic sorting algorithm to support event management, calendar workflows, and adaptive scheduling decisions.
+LifeEngine is a full-stack intelligent scheduling and calendar application developed collaboratively by Thomas Eardley and Daniel Dixon as their final-year Computer Science project at the University of Kent, achieving a mark of 72%.
+
+The application combines a React frontend, Python Flask backend and PostgreSQL database to provide an intelligent calendar system that adapts to users' schedules, preferences and energy levels.
+
+The system has a genetic scheduling optimiser, which uses energy prediction, fatigue and recovery modelling, and evolutionary optimisation techniques to generate scheduling proposals intended to improve productivity and reduce burnout.
+
+Alongside the scheduling system, LifeEngine incorporates an AI-powered calendar agent using a locally hosted Qwen2.5 7B language model through Ollama. The agent interprets natural-language requests and translates them into calendar operations, including timezone-aware event creation.
+
+The project also includes secure user authentication, event and preference management, responsive interfaces, and a modular backend architecture. Together, these components demonstrate the integration of full-stack development, algorithmic optimisation and applied AI within a single software project.
+
 
 <img width="288" height="139.8" alt="image" src="https://github.com/user-attachments/assets/ecac1546-3b6a-4245-84f8-b6d4531bb0b4" />
 <img width="287.8" height="137.4" alt="image" src="https://github.com/user-attachments/assets/de817de5-ac27-433a-9fc5-603853d5f56a" />
