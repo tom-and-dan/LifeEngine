@@ -19,10 +19,16 @@ The project also includes secure user authentication, event and preference manag
 
 - Manage events and schedules through a web dashboard
 - View upcoming events and calendar-based planning views
-- Optimise daily schedule using an energy predicter, evaluator, and genetic scheduling algorithm
-- Use an AI assistant for planning and scheduling support
+- Generate scheduling proposals using energy prediction, evaluation and a genetic algorithm
+- Create calendar events through natural-language requests using a locally hosted AI agent
 - Store user preferences and event settings
 - Support for authentication and user-specific data
+
+### Implementation Notes
+
+The genetic scheduling optimiser was developed as part of the project, including energy prediction, fatigue and recovery modelling, and evolutionary scheduling techniques.
+
+The optimiser was not fully integrated into the web application within the university project timeframe. The repository includes the implemented scheduling components alongside the full-stack calendar application and AI agent.
 
 ## Project Overview
 
@@ -46,6 +52,9 @@ LifeEngine is split into two main parts:
 - Flask-Migrate
 - Flask-JWT-Extended
 - PostgreSQL
+- Ollama
+- Qwen2.5 7B
+- Python dateparser
 
 ## Repository Structure
 
@@ -125,12 +134,10 @@ These documents were produced as part of our University of Kent final-year proje
 
 ## Authors
 
-- Thomas Eardley  
-  - University email: [te215@kent.ac.uk](mailto:te215@kent.ac.uk)
-  - Personal email: [thomaseardley123@gmail.com](mailto:thomaseardley123@gmail.com)
+- Thomas Eardley
+- Daniel Dixon
 
-- Daniel Dixon  
-  - University email: [djd41@kent.ac.uk](mailto:djd41@kent.ac.uk)
+Developed collaboratively as a final-year Computer Science project at the University of Kent.
 
 ## Project Status
 
